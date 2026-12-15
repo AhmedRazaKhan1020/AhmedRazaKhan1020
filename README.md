@@ -19,6 +19,7 @@
 <a href="mailto:ahmedrazakhan2030@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d0221?style=for-the-badge&logo=gmail&logoColor=ff2ec4"/></a>
 <a href="https://personal-portfolio-ahmed.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d0221?style=for-the-badge&logo=googlechrome&logoColor=39ff14" /></a>
 <a href="https://www.instagram.com/ahmii_razz_khan"><img src="https://img.shields.io/badge/Instagram-0d0221?style=for-the-badge&logo=instagram&logoColor=ff2ec4"/></a>
+<a href="https://wa.me/923222774897"><img src="https://img.shields.io/badge/WhatsApp-0d0221?style=for-the-badge&logo=whatsapp&logoColor=39ff14" /></a>
 
 </div>
 
